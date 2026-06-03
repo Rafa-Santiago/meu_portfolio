@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Rafael | Portfólio</title>
+</head>
+
+<body>
+    <!-- Barra de navegação -->
+    <nav class="navbar">
+        <ul class="menu">
+            <li><a href="#home" class="menu-link">Inicio</a></li>
+            <li><a href="#sobre" class="menu-link">Sobre Mim</a></li>
+            <li><a href="#projetos" class="menu-link">Projetos</a></li>
+            <li><a href="#contato" class="menu-link">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- início -->
+    <main id="home" class="home-section">
+        <img src="img/foto de perfil.png" alt="foto de Rafael" class="foto-perfil">
+        <h1 id="home-titulo">Rafael Santiago</h1>
+        <p id="home-descricao">Bem-vindo ao meu portfólio pessoal!</p>
+    </main>
+
+    <!-- Sobre mim -->
+    <section id="sobre" class="sobre-section">
+        <h2 id="sobre-titulo">Sobre Mim</h2>
+        <div id="sobre-conteudo">
+            <p id="sobre-paragrafo"> Olá! Meu nome é Rafael, sou estudante de Ciência da Computação e apaixonado por
+                transformar lógica em
+                linhas de código. Atualmente, tenho focado meus estudos no desenvolvimento de software e tecnologias
+                web, construindo interfaces modernas e responsivas com HTML5, CSS3 e JavaScript.
+            </p>
+        </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="projetos-section">
+        <h2 id="projetos-titulo">Meus Projetos</h2>
+        <div id="projetos-caixa">
+            <div id="projetos-conteudo">
+                <img src="img/plano-de-fundo.jpg" alt="Imagem do Projeto 1" class="projeto-imagem">
+                <h2 id="projeto-1-titulo">Pagina de Login</h2>
+                <p id="projeto-1-paragrafo">Projeto de uma tela de login responsiva desenvolvida com HTML5 e CSS3,
+                    utilizando técnicas modernas
+                    como Flexbox e efeito Glassmorphism.
+                </p>
+                <a href="https://rafa-santiago.github.io/pag_login/" target="_blank" class="link-projeto">Pagina de
+                    Login</a>
+                <a href="https://github.com/rafa-santiago/pag_login" target="_blank" class="link-reposit">Ver Código
+                    no
+                    GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contato-section">
+        <h2 id="contato-titulo">Contato</h2>
+        <form id="contato-form" action="#" method="post">
+            <div>
+                <input type="text" name="nome" placeholder="Seu Nome" required>
+            </div>
+            <div>
+                <textarea name="mensagem" placeholder="Sua Mensagem" required></textarea>
+            </div>
+            <button type="submit" id="btn-contato-enviar">Enviar</button>
+        </form>
+    </section>
+</body>
+<script src="script.js"></script>
+
+</html>
